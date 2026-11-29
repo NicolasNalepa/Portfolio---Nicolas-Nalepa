@@ -26,9 +26,16 @@ function Home() {
         </p>
 
         <p className="intro-availibility">
-             <img src="hatch.jpeg" alt="" />
-             Digital Student - Winter 2027
-        </p>
+        <a
+        href="https://www.hatch.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Visit Hatch’s official website"
+        >
+     <img src="/hatch.jpeg" alt="Hatch" />
+    </a>
+     Digital Student - Winter 2027
+  </p>
     </div>
     
     
