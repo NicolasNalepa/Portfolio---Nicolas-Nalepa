@@ -107,7 +107,7 @@ function Home() {
 
       <img
         className="profile-photo"
-        src="/Me.PNG"
+        src="/headshot.png"
         alt="Nicolas Nalepa"
         width="320"
       />
